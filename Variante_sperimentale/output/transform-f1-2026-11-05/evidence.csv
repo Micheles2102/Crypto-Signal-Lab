@@ -1,0 +1,6 @@
+gate,value,operator,threshold,passed
+pooled_f1_gt_078,0.41481481481481486,>,0.78,False
+precision_gt_050,0.4307692307692308,>,0.5,False
+recall_gt_0214286,0.4,>,0.214286,True
+all_180_causal_origins,180.0,causal_equal,180.0,True
+four_of_six_stable_blocks,1.0,>=,4.0,False

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.tmp/
+.streamlit/secrets.toml
+.worktrees/
+
+# Le cache contengono dati di mercato reali scaricati a runtime.
+data/cache/*

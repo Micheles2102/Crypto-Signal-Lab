@@ -1,0 +1,25 @@
+{
+  "source": "Binance Spot Public Market Data",
+  "base_url": "https://data-api.binance.vision",
+  "endpoints": [
+    "/api/v3/exchangeInfo",
+    "/api/v3/klines"
+  ],
+  "request": {
+    "symbol": "BTCUSDT",
+    "interval": "1d",
+    "start_date": "2020-12-04",
+    "end_date": "2026-12-03",
+    "max_rows": 20000
+  },
+  "retrieved_at_utc": "2026-12-03T20:58:38.220920+00:00",
+  "effective_start_utc": "2020-12-04T00:00:00+00:00",
+  "effective_end_utc": "2026-12-02T00:00:00+00:00",
+  "rows": 2190,
+  "closed_candles_only": true,
+  "loaded_from_cache": false,
+  "base_asset": "BTC",
+  "quote_asset": "USDT",
+  "status": "TRADING",
+  "csv_sha256": "d24619e793ee7b2418e6f36ee7ce3badbbf5c8a48f83eac71a487552beeb57bc"
+}

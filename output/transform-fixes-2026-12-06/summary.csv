@@ -1,0 +1,21 @@
+task,method,weeks,metric,value,multiplier_counts
+regressione,tradizionali/uniforme,90,rmse,0.026567979805846288,k=1:90
+classificazione,tradizionali/uniforme,90,brier,0.1229575110824852,k=1:90
+regressione,tradizionali_scattering/uniforme,90,rmse,0.02991524295283564,k=1:90
+classificazione,tradizionali_scattering/uniforme,90,brier,0.13586711840180016,k=1:90
+regressione,tradizionali_fourier_scattering/uniforme,90,rmse,0.028154248663947123,k=1:90
+classificazione,tradizionali_fourier_scattering/uniforme,90,brier,0.14299758057508855,k=1:90
+regressione,tradizionali_scattering_norm/uniforme,90,rmse,0.03002081945495592,k=1:90
+classificazione,tradizionali_scattering_norm/uniforme,90,brier,0.13372471083339582,k=1:90
+regressione,tradizionali_fourier_scattering_norm/uniforme,90,rmse,0.02877465827934892,k=1:90
+classificazione,tradizionali_fourier_scattering_norm/uniforme,90,brier,0.14585541549414557,k=1:90
+regressione,tradizionali_scattering/blocchi,90,rmse,0.02677263311555782,k=100:5; k=10000:85
+classificazione,tradizionali_scattering/blocchi,90,brier,0.12775094505097734,k=1:10; k=10:4; k=100:7; k=1000:2; k=10000:67
+regressione,tradizionali_fourier_scattering/blocchi,90,rmse,0.027462385811204224,k=10000:90
+classificazione,tradizionali_fourier_scattering/blocchi,90,brier,0.123769237503552,k=1000:1; k=10000:89
+regressione,tradizionali_scattering_norm/blocchi,90,rmse,0.02724145388744807,k=10000:90
+classificazione,tradizionali_scattering_norm/blocchi,90,brier,0.1305871660962482,k=10:1; k=100:9; k=1000:15; k=10000:65
+regressione,tradizionali_fourier_scattering_norm/blocchi,90,rmse,0.027339332854067425,k=10000:90
+classificazione,tradizionali_fourier_scattering_norm/blocchi,90,brier,0.12639025241947147,k=1000:7; k=10000:83
+regressione,baseline_persistenza/last_observation,90,rmse,0.03479450906223187,
+classificazione,baseline_prevalenza/constant_probability,90,brier,0.21990735029155908,
